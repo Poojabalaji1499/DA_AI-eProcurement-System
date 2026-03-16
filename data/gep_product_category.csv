@@ -1,0 +1,21 @@
+category_id,category_name
+CAT_001,Civil Works
+CAT_002,Electrical Works
+CAT_003,IT Infrastructure
+CAT_004,Software Development
+CAT_005,Consultancy Services
+CAT_006,Manpower Supply
+CAT_007,Medical Equipment
+CAT_008,Vehicles
+CAT_009,Stationery
+CAT_010,Facility Management
+CAT_011,Security Services
+CAT_012,Catering
+CAT_013,Hardware and Tools
+CAT_014,Chemicals
+CAT_015,Pharmaceuticals
+CAT_016,Road Construction
+CAT_017,Water Supply
+CAT_018,Waste Management
+CAT_019,Agriculture Products
+CAT_020,Textiles
